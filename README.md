@@ -1,4 +1,4 @@
-## Travel Ghost
-[![And a different ghost has replaced me in the bedroom.](https://imgs.xkcd.com/comics/travel_ghosts.png)](https://xkcd.com/1580/ "And a different ghost has replaced me in the bedroom.")
+## Jealousy
+[![Oh, huh, so you didn't know that story?](https://imgs.xkcd.com/comics/jealousy.png)](https://xkcd.com/420/ "Oh, huh, so you didn't know that story?")
 
 Your daily random xkcd
