@@ -1,4 +1,4 @@
-## Infinite Scrolling
-[![Maybe we should give up on the whole idea of a 'back' button. 'Show me that thing I was looking at a moment ago' might just be too complicated an idea for the modern web.](https://imgs.xkcd.com/comics/infinite_scrolling.png)](https://xkcd.com/1309/ "Maybe we should give up on the whole idea of a 'back' button. 'Show me that thing I was looking at a moment ago' might just be too complicated an idea for the modern web.")
+## The Sun
+[![Obligatory bad guy: This operation is sheer foolishness, and it's not happening on my watch!  Mainly because I can't figure out how to adjust the time.](https://imgs.xkcd.com/comics/the_sun.png)](https://xkcd.com/673/ "Obligatory bad guy: This operation is sheer foolishness, and it's not happening on my watch!  Mainly because I can't figure out how to adjust the time.")
 
 Your daily random xkcd
