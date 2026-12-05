@@ -1,4 +1,4 @@
-## The Sun
-[![Obligatory bad guy: This operation is sheer foolishness, and it's not happening on my watch!  Mainly because I can't figure out how to adjust the time.](https://imgs.xkcd.com/comics/the_sun.png)](https://xkcd.com/673/ "Obligatory bad guy: This operation is sheer foolishness, and it's not happening on my watch!  Mainly because I can't figure out how to adjust the time.")
+## Tones
+[![I need a lawn, so I can yell at kids to stay off it.](https://imgs.xkcd.com/comics/tones.png)](https://xkcd.com/479/ "I need a lawn, so I can yell at kids to stay off it.")
 
 Your daily random xkcd
