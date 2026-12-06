@@ -1,4 +1,4 @@
-## Tones
-[![I need a lawn, so I can yell at kids to stay off it.](https://imgs.xkcd.com/comics/tones.png)](https://xkcd.com/479/ "I need a lawn, so I can yell at kids to stay off it.")
+## Renormalization
+[![Applying renormalization to bullies successfully transformed Pete & Pete's Endless Mike into Finite Mike.](https://imgs.xkcd.com/comics/renormalization.png)](https://xkcd.com/3091/ "Applying renormalization to bullies successfully transformed Pete & Pete's Endless Mike into Finite Mike.")
 
 Your daily random xkcd
