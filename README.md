@@ -1,4 +1,4 @@
-## Renormalization
-[![Applying renormalization to bullies successfully transformed Pete & Pete's Endless Mike into Finite Mike.](https://imgs.xkcd.com/comics/renormalization.png)](https://xkcd.com/3091/ "Applying renormalization to bullies successfully transformed Pete & Pete's Endless Mike into Finite Mike.")
+## Velociraptors
+[![You're probably thinking, 'has it been a decade?'  It's been over thirteen years, buddy.](https://imgs.xkcd.com/comics/velociraptors.jpg)](https://xkcd.com/87/ "You're probably thinking, 'has it been a decade?'  It's been over thirteen years, buddy.")
 
 Your daily random xkcd
