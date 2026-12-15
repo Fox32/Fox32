@@ -1,4 +1,4 @@
-## Sun Avoidance
-[![C'mon, ESA Solar Orbiter team, just give the Parker probe a LITTLE nudge at aphelion. Crash it into the sun. Fulfill the dream of Icarus. It is your destiny.](https://imgs.xkcd.com/comics/sun_avoidance.png)](https://xkcd.com/3029/ "C'mon, ESA Solar Orbiter team, just give the Parker probe a LITTLE nudge at aphelion. Crash it into the sun. Fulfill the dream of Icarus. It is your destiny.")
+## Mario
+[![Why would anyone ever, ever say that?  Please, nobody ever say that.](https://imgs.xkcd.com/comics/mario.png)](https://xkcd.com/151/ "Why would anyone ever, ever say that?  Please, nobody ever say that.")
 
 Your daily random xkcd
