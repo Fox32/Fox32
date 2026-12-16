@@ -1,4 +1,4 @@
-## Mario
-[![Why would anyone ever, ever say that?  Please, nobody ever say that.](https://imgs.xkcd.com/comics/mario.png)](https://xkcd.com/151/ "Why would anyone ever, ever say that?  Please, nobody ever say that.")
+## Kerning
+[![I have never been as self-conscious about my handwriting as when I was inking in the caption for this comic.](https://imgs.xkcd.com/comics/kerning.png)](https://xkcd.com/1015/ "I have never been as self-conscious about my handwriting as when I was inking in the caption for this comic.")
 
 Your daily random xkcd
