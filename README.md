@@ -1,4 +1,4 @@
-## Kerning
-[![I have never been as self-conscious about my handwriting as when I was inking in the caption for this comic.](https://imgs.xkcd.com/comics/kerning.png)](https://xkcd.com/1015/ "I have never been as self-conscious about my handwriting as when I was inking in the caption for this comic.")
+## Human Subjects
+[![After meeting with a few of the subjects, the IRB actually recommended that you stop stressing out so much about safety guidelines.](https://imgs.xkcd.com/comics/human_subjects.png)](https://xkcd.com/1594/ "After meeting with a few of the subjects, the IRB actually recommended that you stop stressing out so much about safety guidelines.")
 
 Your daily random xkcd
