@@ -1,4 +1,4 @@
-## Human Subjects
-[![After meeting with a few of the subjects, the IRB actually recommended that you stop stressing out so much about safety guidelines.](https://imgs.xkcd.com/comics/human_subjects.png)](https://xkcd.com/1594/ "After meeting with a few of the subjects, the IRB actually recommended that you stop stressing out so much about safety guidelines.")
+## Networking Problems
+[![LOOK, THE LATENCY FALLS EVERY TIME YOU CLAP YOUR HANDS AND SAY YOU BELIEVE](https://imgs.xkcd.com/comics/networking_problems.png)](https://xkcd.com/2259/ "LOOK, THE LATENCY FALLS EVERY TIME YOU CLAP YOUR HANDS AND SAY YOU BELIEVE")
 
 Your daily random xkcd
