@@ -1,4 +1,4 @@
-## Networking Problems
-[![LOOK, THE LATENCY FALLS EVERY TIME YOU CLAP YOUR HANDS AND SAY YOU BELIEVE](https://imgs.xkcd.com/comics/networking_problems.png)](https://xkcd.com/2259/ "LOOK, THE LATENCY FALLS EVERY TIME YOU CLAP YOUR HANDS AND SAY YOU BELIEVE")
+## Galaxies
+[![I know it seems overwhelming, but don't worry; I'm sure most of them have only a few stars, and probably no planets.](https://imgs.xkcd.com/comics/galaxies.png)](https://xkcd.com/2596/ "I know it seems overwhelming, but don't worry; I'm sure most of them have only a few stars, and probably no planets.")
 
 Your daily random xkcd
