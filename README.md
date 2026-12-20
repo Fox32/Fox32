@@ -1,4 +1,4 @@
-## Galaxies
-[![I know it seems overwhelming, but don't worry; I'm sure most of them have only a few stars, and probably no planets.](https://imgs.xkcd.com/comics/galaxies.png)](https://xkcd.com/2596/ "I know it seems overwhelming, but don't worry; I'm sure most of them have only a few stars, and probably no planets.")
+## Trick Play
+[![I've been trying to find out whether the Laws of the Game take the axiom of choice or not, but FIFA officials keep blocking my number.](https://imgs.xkcd.com/comics/trick_play.png)](https://xkcd.com/3282/ "I've been trying to find out whether the Laws of the Game take the axiom of choice or not, but FIFA officials keep blocking my number.")
 
 Your daily random xkcd
