@@ -1,4 +1,4 @@
-## Trick Play
-[![I've been trying to find out whether the Laws of the Game take the axiom of choice or not, but FIFA officials keep blocking my number.](https://imgs.xkcd.com/comics/trick_play.png)](https://xkcd.com/3282/ "I've been trying to find out whether the Laws of the Game take the axiom of choice or not, but FIFA officials keep blocking my number.")
+## Final Exam
+[![For those of you also taking Game Theory, your grade in that class will be based on how close your grade on this exam is to 80% of the average.](https://imgs.xkcd.com/comics/final_exam.png)](https://xkcd.com/2385/ "For those of you also taking Game Theory, your grade in that class will be based on how close your grade on this exam is to 80% of the average.")
 
 Your daily random xkcd
