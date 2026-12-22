@@ -1,4 +1,4 @@
-## Final Exam
-[![For those of you also taking Game Theory, your grade in that class will be based on how close your grade on this exam is to 80% of the average.](https://imgs.xkcd.com/comics/final_exam.png)](https://xkcd.com/2385/ "For those of you also taking Game Theory, your grade in that class will be based on how close your grade on this exam is to 80% of the average.")
+## Dangerous Fields
+[![Eventually, every epidemiologist becomes another statistic, a dedication to record-keeping which their colleagues sincerely appreciate.](https://imgs.xkcd.com/comics/dangerous_fields.png)](https://xkcd.com/2142/ "Eventually, every epidemiologist becomes another statistic, a dedication to record-keeping which their colleagues sincerely appreciate.")
 
 Your daily random xkcd
