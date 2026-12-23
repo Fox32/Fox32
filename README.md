@@ -1,4 +1,4 @@
-## Dangerous Fields
-[![Eventually, every epidemiologist becomes another statistic, a dedication to record-keeping which their colleagues sincerely appreciate.](https://imgs.xkcd.com/comics/dangerous_fields.png)](https://xkcd.com/2142/ "Eventually, every epidemiologist becomes another statistic, a dedication to record-keeping which their colleagues sincerely appreciate.")
+## Bracket Symbols
+[![’"‘”’" means "I edited this text on both my phone and my laptop before sending it"](https://imgs.xkcd.com/comics/bracket_symbols.png)](https://xkcd.com/2954/ "’"‘”’" means "I edited this text on both my phone and my laptop before sending it"")
 
 Your daily random xkcd
