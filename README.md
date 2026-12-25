@@ -1,4 +1,4 @@
-## Anatomy Text
-[![For many of the anatomy pictures on Wikipedia, I think this is actually not far from reality. They only look all formal and professional due to careful cropping.](https://imgs.xkcd.com/comics/anatomy_text.png)](https://xkcd.com/631/ "For many of the anatomy pictures on Wikipedia, I think this is actually not far from reality. They only look all formal and professional due to careful cropping.")
+## Linked List Interview Problem
+[![I'd traverse it myself, but it's singly linked, so I'm worried that I won't be able to find my way back to 2021.](https://imgs.xkcd.com/comics/linked_list_interview_problem.png)](https://xkcd.com/2483/ "I'd traverse it myself, but it's singly linked, so I'm worried that I won't be able to find my way back to 2021.")
 
 Your daily random xkcd
