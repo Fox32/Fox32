@@ -1,4 +1,4 @@
-## Linked List Interview Problem
-[![I'd traverse it myself, but it's singly linked, so I'm worried that I won't be able to find my way back to 2021.](https://imgs.xkcd.com/comics/linked_list_interview_problem.png)](https://xkcd.com/2483/ "I'd traverse it myself, but it's singly linked, so I'm worried that I won't be able to find my way back to 2021.")
+## Ghostbusters Marathon
+[![If you walk out that door you'll be crossing the Rubicon with me, and that's one stream I'm not ready to cross.](https://imgs.xkcd.com/comics/ghostbusters_marathon.png)](https://xkcd.com/213/ "If you walk out that door you'll be crossing the Rubicon with me, and that's one stream I'm not ready to cross.")
 
 Your daily random xkcd
