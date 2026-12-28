@@ -1,4 +1,4 @@
-## Tower of Babel
-[![Soon, linguists will be wandering around everywhere, saying things like "colorless green ideas sleep furiously" and "more people have been to Russia than I have," and speech will become unintelligible.](https://imgs.xkcd.com/comics/tower_of_babel.png)](https://xkcd.com/2421/ "Soon, linguists will be wandering around everywhere, saying things like "colorless green ideas sleep furiously" and "more people have been to Russia than I have," and speech will become unintelligible.")
+## TV Problems
+[![Certified skydiving instructors know way more about safely falling from planes than I do, and are way more likely to die that way.](https://imgs.xkcd.com/comics/tv_problems.png)](https://xkcd.com/1760/ "Certified skydiving instructors know way more about safely falling from planes than I do, and are way more likely to die that way.")
 
 Your daily random xkcd
