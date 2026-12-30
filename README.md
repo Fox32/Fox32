@@ -1,4 +1,4 @@
-## Five-Minute Comics: Part 2
-[![Dear Wiccan readers: I understand modern Wiccans are not usually all about the curses and hexes. But Darth Vader was recently converted from Episcopalianism and he's still figuring it all out.](https://imgs.xkcd.com/comics/five_minute_comics_part_2.png)](https://xkcd.com/820/ "Dear Wiccan readers: I understand modern Wiccans are not usually all about the curses and hexes. But Darth Vader was recently converted from Episcopalianism and he's still figuring it all out.")
+## Gravity Wells
+[![This doesn't take into account the energy imparted by orbital motion (or gravity assists or the Oberth effect), all of which can make it easier to reach outer planets.](https://imgs.xkcd.com/comics/gravity_wells.png)](https://xkcd.com/681/ "This doesn't take into account the energy imparted by orbital motion (or gravity assists or the Oberth effect), all of which can make it easier to reach outer planets.")
 
 Your daily random xkcd
