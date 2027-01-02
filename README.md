@@ -1,4 +1,4 @@
-## EST
-[![The month names are the same, except that the fourth month only has the name 'April' in even-numbered years, and is otherwise unnamed.](https://imgs.xkcd.com/comics/est.png)](https://xkcd.com/1061/ "The month names are the same, except that the fourth month only has the name 'April' in even-numbered years, and is otherwise unnamed.")
+## Old Days
+[![Lot of drama in those days, including constant efforts to force the "Reflections on Trusting Trust" guy into retirement so we could stop being so paranoid about compilers.](https://imgs.xkcd.com/comics/old_days.png)](https://xkcd.com/1755/ "Lot of drama in those days, including constant efforts to force the "Reflections on Trusting Trust" guy into retirement so we could stop being so paranoid about compilers.")
 
 Your daily random xkcd
